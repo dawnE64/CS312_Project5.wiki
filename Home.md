@@ -5,6 +5,7 @@ Welcome to the CS312_Project5 wiki!
 
 
 # Greedy
+Interesting point: you can tell if it is not optimal if there are any lines crossing.
 ## Testing Greedy
 * Set the problem size really small like 5. The solution should generally be the same, so it's easily verifiable.
 
