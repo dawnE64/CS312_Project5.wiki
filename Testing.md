@@ -16,3 +16,4 @@
 * Cost of tour: 
 
 BUG: It keeps stalling out on me
+https://github.com/dawnE64/CS312_Project5/issues/4
