@@ -5,10 +5,9 @@ Similar to HW 17 or 18. At a state, check nodes for the next one etc...
 You don't have to do an actual adjacency list.
 
 Biggest difference is that Branch and Bound should have a heap for all the states
-
-Usually a matrix or something for the state
-Usually people create a node class with current lower bound and current node
-Keep list of nodes you've already visited
+* Usually a matrix or something for the state
+* Usually people create a node class with current lower bound and current node
+* Keep list of nodes you've already visited
 
 
 ***
