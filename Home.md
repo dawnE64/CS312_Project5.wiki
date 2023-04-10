@@ -5,6 +5,8 @@ Welcome to the CS312_Project5 wiki!
 
 
 # Greedy
+## Testing Greedy
+* Set the problem size really small like 5. The solution should generally be the same, so it's easily verifiable.
 
 
 # Branch and Bound
