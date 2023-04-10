@@ -3,6 +3,8 @@ Welcome to the CS312_Project5 wiki!
 # Provided code
 * PATH is constructed using number from 0 to n - 1.
 * Leave off the first 0. Include the last 0. (automatically builds lines from 0 to first given number. But will not automatically return to 0 in the end.)
+***
+
 
 # Default
 * Just picks a random number
