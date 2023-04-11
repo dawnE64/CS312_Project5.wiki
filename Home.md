@@ -33,4 +33,4 @@ Interesting point: you can tell if it is not optimal if there are any lines cros
 (TA) Biggest difference is that Branch and Bound should have a heap for all the states
 * Usually a matrix or something for the state
 * Usually people create a node class with current lower bound and current node
-* Keep list of nodes you've already visited
+* Keep list of nodes you've already visited too. There may be more this than just these 3
