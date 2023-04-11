@@ -12,8 +12,7 @@
 
 2. Nodes: 4 | Seed: 20 | Difficulty: Hard (Deterministic)
 * Route: DCBA
-* Solutions: 
-* Cost of tour: 
+* Solutions: 242968
+* Cost of tour: inf
 
-BUG: It keeps stalling out on me
-https://github.com/dawnE64/CS312_Project5/issues/4
+This is not an error! This particular setup (problem 4 seed 20) is just an impossible tour. So my algorithm is complete!
